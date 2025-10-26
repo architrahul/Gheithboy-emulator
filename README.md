@@ -1,27 +1,35 @@
-# GheithBoy Emulator
+# 🎮 GheithBoy Emulator
 
-A Game Boy emulator written in C++ utilizing SDL2 library for graphics.
+A **pixel-accurate Game Boy emulator** written in **C++** using **SDL2** for graphics and input.  
+Developed as a final project for a Computer Architecture course by **Archit Patil**, **Jai Nagaraj**, **Ella Whitney**, and **Rishi** (Apr 2025).
+
+---
 
 ## Features
 
-*   CPU Emulation (SM83 core)
-*   Semi asynchronous main loop
-*   PPU (Picture Processing Unit) with background, window, and sprite rendering
-*   Timer and Interrupt Handling
-*   Input Handling
-*   SDL2 for display and input
-*   No MBC (can still run multiple games present in this repo)
+- **CPU Emulation:** Implements the SM83 CPU core with full instruction set.
+- **PPU (Picture Processing Unit):** Handles background, window, and sprite rendering.
+- **Accurate Timing:** Supports hardware timers and interrupt handling.
+- **Input Handling:** Maps keyboard input to Game Boy controls.
+- **Graphics & Audio:** Uses SDL2 for display and input (audio in progress).
+- **ROM Support:** Can run multiple no-MBC Game Boy ROMs included in the repository.
+- **Performance:** Streamlined event loop and optimized PPU to achieve **60 FPS** emulation.
 
-## Dependencies
+---
 
-*   **C++ Compiler:**
-*   **Make:**
-*   **SDL2:**
+## Technical Overview
 
-# Install SDL2
+- **Language:** C++  
+- **Graphics & Input:** SDL2  
+- **Architecture:** Semi-asynchronous main loop for parallel CPU–PPU timing.  
+- **Memory:** Emulates memory-mapped I/O and VRAM for sprite/background rendering.  
+- **Performance:** Designed for accuracy and stability across ROMs.
+
+---
+
+## Setup
+
+### Install Dependencies
+#### macOS (Homebrew)
+```bash
 brew install sdl2
-
-# To run game: make run ROM=[game_file].gb
-#              make run (will run tetris.gb) by default
-# To compile:  make
-# To clean:    make clean
